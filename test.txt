@@ -1,1 +1,3 @@
-this is a test file
+Welcome to Learning Git
+
+This is a test file
